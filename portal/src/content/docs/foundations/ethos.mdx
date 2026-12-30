@@ -1,0 +1,14 @@
+---
+title: Ethos & Visual Grammar
+description: Locked Pass 1–3 structural baseline shared across every designkit product.
+---
+
+## Locked Structural Baseline
+
+- **Dual-Mode Light & Dark Parity**: Explicit user toggle (`System` / `Light` / `Dark`) → visitor `prefers-color-scheme` → **Light** default fallback.
+- **Corner Geometry**: **Precision (`6px` containers / `4px` controls)** default; **Razor (`0px`)** for stacked/flush layouts; **Soft Utility (`10px` / `6px`)** sparingly. **Hard ceiling: `10px`.**
+- **Surface Separation**: **Whisper Lift** (`1px` border + subtle physical shadow in Light, hairline-only in Dark) primary; **Flat Hairline** secondary.
+- **Density**: **Balanced Studio** (`16px` padding / `38px` rows) default; **Compact Instrument** (`12px` / `30px`) for dense lists & small tables.
+- **Typography & Labels**: **Sans + Mono only** (no serif display headings). Sentence-case quiet sans default; uppercase tracked mono optional for software-engineering/telemetry UIs. Mandatory `tabular-nums` on all metrics and tables.
+- **Micro-Grammar**: Accent primary CTA; archetype-matched navigation (collapsible left rail for intensive apps, horizontal top bar for smaller utilities); **Quiet Tinted Halo** focus ring default (`Crisp 2px Accent Offset` secondary); restrained single-library icons (**Phosphor** or **Iconoir**) with muted KPI badges + inline tabular deltas; **Crisp Functional (`120–140ms`)** motion.
+- **Font Provenance**: Upstream references only (`tokens/fonts.json` → `@fontsource/*` or OS-native fonts); zero committed `.woff2`/`.ttf` binaries.

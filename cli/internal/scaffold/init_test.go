@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cooperwallace/designkit"
-	"github.com/cooperwallace/designkit/cli/internal/scaffold"
-	"github.com/cooperwallace/designkit/cli/internal/tokens"
+	"github.com/Cooper-Wallace/designkit"
+	"github.com/Cooper-Wallace/designkit/cli/internal/scaffold"
+	"github.com/Cooper-Wallace/designkit/cli/internal/tokens"
 )
 
 func TestInitWebAndDryRun(t *testing.T) {

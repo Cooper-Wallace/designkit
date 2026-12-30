@@ -9,7 +9,7 @@ Load and follow this skill before authoring or refactoring any user-facing inter
 
 ## 1. Pre-Flight Checklist (Mandatory Before Writing UI Code)
 
-1. **Inspect Available DNAs**: Run `designkit list --json` (or read `tokens/dnas/` in `$HOME/Projects/designkit`).
+1. **Inspect Available DNAs**: Run `designkit list --json` (or inspect `$HOME/Projects/designkit/tokens/dnas/`).
 2. **Match Archetype to DNA**:
    - **Dashboards / Analytical Workbenches / Telemetry**: Choose `braun-instrument` (default benchmark) or `nordic-paper` (warmer calm utility).
    - **Media Utilities / Personal Portals / Non-Dashboard Apps**: Choose `terracotta-atelier` or `nordic-paper`.
@@ -25,7 +25,7 @@ Load and follow this skill before authoring or refactoring any user-facing inter
 - **Typography**: **Sans + Mono only** (no serif display headings). Use **sentence-case quiet sans** for normal UI labels (optional uppercase tracked mono for engineering/telemetry views). Always apply `tabular-nums` + `--dk-font-mono` to metrics, tables, deltas, and timestamps.
 - **Primary CTA & Navigation**: Primary CTA uses `--dk-accent`. Use a **collapsible left rail** for intensive multi-view apps and a **clean horizontal top bar** for focused smaller utilities.
 - **Focus, Icons & Motion**: Default **Quiet Tinted Halo** focus ring (`3px` `--dk-accent-halo`; secondary `2px` accent offset). Use **Phosphor** or **Iconoir** (`1.5px`) exclusively—muted KPI icon tiles are great when paired cleanly with an inline tabular delta. Keep motion strictly **Crisp Functional (`120–150ms`)** with zero spring bounce.
-- **Web Stack (v0.1)**: Standardize React interactive primitives on **Base UI** + **TanStack Table**.
+- **Web Stack (v0.1)**: Standardize React interactive primitives strictly on **Base UI** + **TanStack Table**.
 - **3-Tier Charts**: Use `adapters/charts/resolve-chart-tokens.ts` across **Observable Plot** (analytical SVG), **uPlot** (high-density Canvas telemetry), and **TradingView Lightweight Charts** (financial OHLC with compliant Apache-2.0 attribution).
 - **Zero Lifted Font Files**: Never commit `.woff2`/`.ttf`/`.otf` font binaries. Reference upstream `@fontsource/*` packages or native OS fonts per `tokens/fonts.json`.
 

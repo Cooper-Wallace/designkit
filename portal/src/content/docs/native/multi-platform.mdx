@@ -1,0 +1,21 @@
+---
+title: Multi-Platform Native Outputs & 3-Tier Charts
+description: Compiling one W3C DTCG source into Web, KDE Plasma 6 QML, macOS SwiftUI, Windows WinUI 3, and unified chart themes.
+---
+
+## 4 Compiled Targets from One DTCG Source
+
+Run `designkit tokens build` to emit deterministic artifacts under `dist/`:
+
+- **Web**: `dist/web/<dna>.css`, `<dna>.tailwind.css` (`@theme`), `<dna>.tokens.ts` + React v0.1 primitive recipes (`Base UI` + `TanStack Table`).
+- **Linux KDE Plasma 6**: `dist/kde-plasma6/<Name>Tokens.qml` (Qt6 / Kirigami singleton).
+- **macOS Native**: `dist/macos/<Name>Tokens.swift` (SwiftUI adaptive `Color` + `CGFloat`).
+- **Windows Native**: `dist/windows/<Name>Tokens.xaml` (WinUI 3 `ThemeDictionaries`).
+
+## 3-Tier Data Visualization Registry
+
+All three charting engines share `adapters/charts/resolve-chart-tokens.ts`:
+
+1. **Observable Plot** (`ISC`, SVG) — analytical/statistical charts inheriting CSS `var(--dk-*)` natively.
+2. **uPlot** (`MIT`, Canvas 2D) — high-density 60fps time-series & telemetry (10k–500k+ points).
+3. **TradingView Lightweight Charts** (`Apache-2.0`, Canvas 2D) — financial OHLC candlesticks & volume (preserving required visible TradingView attribution).

@@ -11,7 +11,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/cooperwallace/designkit/cli/internal/tokens"
+	"github.com/Cooper-Wallace/designkit/cli/internal/tokens"
 )
 
 // Severity classifies audit findings.

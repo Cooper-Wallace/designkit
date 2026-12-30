@@ -42,12 +42,18 @@ Welcome to **`designkit`**, Cooper Wallace's standalone cross-platform design go
 │   ├── charts/                      # 3-tier chart bridge (Observable Plot, uPlot, Lightweight Charts)
 │   └── react/                       # v0.1 React primitive guidelines (Base UI + TanStack Table)
 │
+├── portal/                          # Astro Starlight living docs & interactive specimen portal + Playwright a11y
+│   ├── astro.config.mjs
+│   ├── playwright.config.ts
+│   └── src/content/docs/            # Foundations, DNAs, Interactive Workbench, Multi-Platform Guides
+│
 ├── cli/                             # Go 1.23+ standard-library CLI
 │   ├── cmd/designkit/               # list, init, tokens build, audit [--json], preview, version
 │   └── internal/                    # catalog, tokens (DTCG compiler), audit (anti-slop + font check), scaffold
 │
-├── skill/
-│   └── SKILL.md                     # Compact coding-agent UI contract discovered by agentkit
+├── skills/
+│   └── designkit/
+│       └── SKILL.md                 # Compact coding-agent UI contract discovered by agentkit
 │
 └── docs/
     ├── ethos.md                     # Locked visual & micro-grammar rules

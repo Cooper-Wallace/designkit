@@ -1,0 +1,129 @@
+---
+/* Interactive Specimen Workbench island consuming compiled designkit tokens */
+---
+<div class="dk-stage" id="dk-workbench" data-dna="braun-instrument" data-theme="light">
+  <div class="dk-toolbar">
+    <div class="dk-pill-row" role="tablist" aria-label="Select Design DNA">
+      <button type="button" class="dk-btn-secondary" data-dna-pick="braun-instrument">Braun Instrument</button>
+      <button type="button" class="dk-btn-secondary" data-dna-pick="nordic-paper">Nordic Paper</button>
+      <button type="button" class="dk-btn-secondary" data-dna-pick="terracotta-atelier">Terracotta Atelier</button>
+    </div>
+    <div class="dk-pill-row" role="group" aria-label="Select Color Mode">
+      <button type="button" class="dk-btn-secondary" data-mode-pick="light">Light</button>
+      <button type="button" class="dk-btn-secondary" data-mode-pick="dark">Dark</button>
+      <button type="button" class="dk-btn-primary">Run Evaluation</button>
+    </div>
+  </div>
+
+  <div class="dk-kpi-grid" style="margin-bottom: 14px;">
+    <div class="dk-panel">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+        <div>
+          <div style="font-size:12px; color:var(--dk-ink-muted);">Brier skill score</div>
+          <div style="display:flex; align-items:baseline; gap:8px; margin-top:4px;">
+            <span class="dk-mono" style="font-size:20px; font-weight:600;">0.284</span>
+            <span class="dk-mono" style="font-size:12px; color:var(--dk-positive);">+0.018</span>
+          </div>
+        </div>
+        <span class="dk-icon-badge" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="dk-panel">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+        <div>
+          <div style="font-size:12px; color:var(--dk-ink-muted);">Evaluation P95</div>
+          <div style="display:flex; align-items:baseline; gap:8px; margin-top:4px;">
+            <span class="dk-mono" style="font-size:20px; font-weight:600;">41.2 ms</span>
+            <span class="dk-mono" style="font-size:12px; color:var(--dk-positive);">-6.4%</span>
+          </div>
+        </div>
+        <span class="dk-icon-badge" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="dk-panel">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+        <div>
+          <div style="font-size:12px; color:var(--dk-ink-muted);">Feature drift (KS)</div>
+          <div style="display:flex; align-items:baseline; gap:8px; margin-top:4px;">
+            <span class="dk-mono" style="font-size:20px; font-weight:600;">0.062</span>
+            <span class="dk-mono" style="font-size:12px; color:var(--dk-warning);">stable</span>
+          </div>
+        </div>
+        <span class="dk-icon-badge" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div class="dk-panel">
+    <table class="dk-table">
+      <thead>
+        <tr style="color:var(--dk-ink-muted);">
+          <th>Run ID</th>
+          <th>Cohort</th>
+          <th class="num">Log Loss</th>
+          <th class="num">Delta</th>
+          <th class="num">State</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="dk-mono">run-4821</td>
+          <td>bazaar / equity-bars-5m</td>
+          <td class="num dk-mono">0.4128</td>
+          <td class="num dk-mono" style="color:var(--dk-positive);">-0.0142</td>
+          <td class="num dk-mono" style="color:var(--dk-positive);">PROMOTED</td>
+        </tr>
+        <tr>
+          <td class="dk-mono">run-4819</td>
+          <td>saber / pitch-tunnel-v3</td>
+          <td class="num dk-mono">0.4391</td>
+          <td class="num dk-mono" style="color:var(--dk-positive);">-0.0085</td>
+          <td class="num dk-mono" style="color:var(--dk-positive);">VERIFIED</td>
+        </tr>
+        <tr>
+          <td class="dk-mono">run-4814</td>
+          <td>bazaar / vol-regime-hmm</td>
+          <td class="num dk-mono">0.4610</td>
+          <td class="num dk-mono" style="color:var(--dk-negative);">+0.0114</td>
+          <td class="num dk-mono" style="color:var(--dk-warning);">DRIFT WARN</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="dk-well" data-dna="blueprint-cad" style="margin-top:14px; border-radius:var(--dk-radius-razor);">
+    <div style="display:flex; justify-content:space-between; font-size:12px;">
+      <span class="dk-mono" style="color:var(--dk-accent); font-weight:600;">SCOPED MOTIF · BLUEPRINT CAD</span>
+      <span class="dk-mono" style="color:var(--dk-ink-muted);">INGEST -&gt; PARQUET -&gt; EVAL</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  const wb = document.getElementById('dk-workbench');
+  if (wb) {
+    const syncTheme = () => {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      wb.dataset.theme = dark ? 'dark' : 'light';
+    };
+    syncTheme();
+    wb.querySelectorAll('[data-dna-pick]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        wb.dataset.dna = btn.getAttribute('data-dna-pick') || 'braun-instrument';
+      });
+    });
+    wb.querySelectorAll('[data-mode-pick]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        wb.dataset.theme = btn.getAttribute('data-mode-pick') || 'light';
+      });
+    });
+  }
+</script>

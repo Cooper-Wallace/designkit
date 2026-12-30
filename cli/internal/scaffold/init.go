@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/cooperwallace/designkit/cli/internal/tokens"
+	"github.com/Cooper-Wallace/designkit/cli/internal/tokens"
 )
 
 // Options configures `designkit init`.

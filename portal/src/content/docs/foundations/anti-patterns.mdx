@@ -1,0 +1,15 @@
+---
+title: Anti-Slop Guardrails
+description: Concrete negative constraints enforced automatically by designkit audit.
+---
+
+| Rule ID | Severity | What It Blocks | Recommended Replacement |
+| :--- | :--- | :--- | :--- |
+| `no-raw-color` | `error` | Hardcoded hex colors or raw Tailwind palette classes (`bg-slate-900`, `text-indigo-400`) | Semantic tokens (`bg-surface`, `text-ink`, `var(--dk-*)`) |
+| `no-ai-slop-gradient` | `error` | Decorative `bg-gradient-to-*` / `linear-gradient(...)` on cards or buttons | Flat `--dk-surface` + `1px` `--dk-border` |
+| `no-fake-glass` | `error` | `backdrop-blur-*` glassmorphism on solid surfaces | Whisper Lift or Flat Hairline |
+| `no-heavy-shadow` | `error` | `shadow-xl` / `shadow-2xl` drop shadows | `--dk-elevation-surface` or `none` |
+| `radius-ceiling` | `error` | `rounded-2xl`, `rounded-3xl`, or CSS `border-radius > 10px` | `--dk-radius-container` (`6px`) / `--dk-radius-control` (`4px`) |
+| `no-vendored-fonts` | `error` | Lifted `.woff`, `.woff2`, `.ttf`, `.otf` binaries committed in git | Upstream `@fontsource/*` or native OS fonts in `tokens/fonts.json` |
+| `motif-full-app-misuse` | `error` | Using a `scoped-motif` (`blueprint-cad`) as a full-app `designkit.json` DNA | Select a `dashboard-core` or `expressive-app` DNA |
+| `no-bounce-motion` | `warning` | `animate-bounce` / `animate-pulse` decorative UI animations | Crisp functional transitions (`120–140ms`) |

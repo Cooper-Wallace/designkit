@@ -1,0 +1,23 @@
+---
+title: designkit
+description: Cross-platform design governance, canonical W3C DTCG tokens, archetype-scoped Design DNAs, and deterministic anti-slop auditing.
+---
+
+import SpecimenWorkbench from '../../components/SpecimenWorkbench.astro';
+
+**designkit** governs visual craft across web apps, analytical dashboards, and lightweight machine-native local utilities (KDE Plasma 6 QML, macOS SwiftUI, Windows WinUI 3)—so products feel modern, tech-forward, and intentionally designed rather than generic "Coding Agent Style."
+
+## Live Specimen Preview
+
+Toggle between Design DNAs and Light/Dark modes directly below (rendered from compiled `dist/web/*.css` tokens):
+
+<SpecimenWorkbench />
+
+## Quick CLI Commands
+
+```bash
+designkit list --json
+designkit tokens build
+designkit init --dna braun-instrument --target web
+designkit audit ./src --json
+```

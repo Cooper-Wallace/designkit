@@ -1,0 +1,122 @@
+/* Portal styling dogfooding compiled designkit tokens (zero raw hex values) */
+@import "../../../dist/web/braun-instrument.css";
+@import "../../../dist/web/nordic-paper.css";
+@import "../../../dist/web/terracotta-atelier.css";
+@import "../../../dist/web/blueprint-cad.css";
+
+:root {
+  --sl-font: var(--dk-font-sans);
+  --sl-font-mono: var(--dk-font-mono);
+  --sl-color-accent: var(--dk-accent);
+  --sl-color-accent-high: var(--dk-accent);
+  --sl-color-accent-low: var(--dk-accent-soft);
+}
+
+.dk-stage {
+  background: var(--dk-canvas);
+  color: var(--dk-ink);
+  border: var(--dk-border-width) solid var(--dk-border);
+  border-radius: var(--dk-radius-container);
+  padding: var(--dk-spacing-card-balanced);
+  font-family: var(--dk-font-sans);
+}
+
+.dk-panel {
+  background: var(--dk-surface);
+  border: var(--dk-border-width) solid var(--dk-border);
+  border-radius: var(--dk-radius-container);
+  box-shadow: var(--dk-elevation-surface);
+  padding: var(--dk-spacing-card-balanced);
+}
+
+.dk-well {
+  background: var(--dk-surface-subtle);
+  border: var(--dk-border-width) solid var(--dk-border);
+  border-radius: var(--dk-radius-control);
+  padding: var(--dk-spacing-card-compact);
+}
+
+.dk-btn-primary {
+  background: var(--dk-accent);
+  color: var(--dk-accent-ink);
+  border: var(--dk-border-width) solid var(--dk-accent);
+  border-radius: var(--dk-radius-control);
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity var(--dk-motion-fast) var(--dk-motion-easing);
+}
+
+.dk-btn-primary:focus-visible,
+.dk-btn-secondary:focus-visible {
+  outline: none;
+  border-color: var(--dk-accent);
+  box-shadow: 0 0 0 var(--dk-focus-halo-width) var(--dk-accent-halo);
+}
+
+.dk-btn-secondary {
+  background: var(--dk-surface);
+  color: var(--dk-ink);
+  border: var(--dk-border-width) solid var(--dk-border-strong);
+  border-radius: var(--dk-radius-control);
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.dk-mono {
+  font-family: var(--dk-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.dk-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.dk-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.dk-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dk-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.dk-table th,
+.dk-table td {
+  padding: 8px 10px;
+  border-bottom: var(--dk-border-width) solid var(--dk-border);
+  text-align: left;
+}
+
+.dk-table th.num,
+.dk-table td.num {
+  text-align: right;
+}
+
+.dk-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--dk-radius-control);
+  background: var(--dk-accent-soft);
+  color: var(--dk-accent);
+}

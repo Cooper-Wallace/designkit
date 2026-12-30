@@ -10,10 +10,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/cooperwallace/designkit"
-	"github.com/cooperwallace/designkit/cli/internal/audit"
-	"github.com/cooperwallace/designkit/cli/internal/scaffold"
-	"github.com/cooperwallace/designkit/cli/internal/tokens"
+	"github.com/Cooper-Wallace/designkit"
+	"github.com/Cooper-Wallace/designkit/cli/internal/audit"
+	"github.com/Cooper-Wallace/designkit/cli/internal/scaffold"
+	"github.com/Cooper-Wallace/designkit/cli/internal/tokens"
 )
 
 const version = "0.1.0"

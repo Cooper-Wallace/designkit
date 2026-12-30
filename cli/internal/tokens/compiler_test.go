@@ -5,8 +5,8 @@ import (
 	"testing"
 	"testing/fstest"
 
-	"github.com/cooperwallace/designkit"
-	"github.com/cooperwallace/designkit/cli/internal/tokens"
+	"github.com/Cooper-Wallace/designkit"
+	"github.com/Cooper-Wallace/designkit/cli/internal/tokens"
 )
 
 func TestLoadEmbeddedCatalogAndCompileAllTargets(t *testing.T) {
