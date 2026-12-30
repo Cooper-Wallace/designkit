@@ -11,8 +11,8 @@
     "test:a11y": "playwright test"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.34.3",
-    "astro": "^5.7.10"
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.5"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.2",
