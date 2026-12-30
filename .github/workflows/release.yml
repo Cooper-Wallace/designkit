@@ -1,0 +1,19 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pull-requests: write
+  statuses: write
+  actions: write
+  packages: write
+
+jobs:
+  release:
+    name: "Universal Semantic Release"
+    uses: Cooper-Wallace/repokit/.github/workflows/reusable-release.yml@v1
+    secrets: inherit
