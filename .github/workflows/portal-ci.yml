@@ -1,0 +1,38 @@
+name: Portal & Anti-Slop Verification
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  portal-and-audit:
+    name: Starlight Portal & DesignKit Audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: portal/package-lock.json
+
+      - name: Verify deterministic token build & anti-slop audit
+        run: |
+          go run ./cli/cmd/designkit tokens build --dry-run
+          go run ./cli/cmd/designkit audit .
+
+      - name: Build Astro Starlight portal
+        working-directory: portal
+        run: |
+          npm ci
+          npm run build
