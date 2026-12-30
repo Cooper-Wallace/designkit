@@ -1,0 +1,159 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Nordic Paper — Dashboard Core Benchmark #2. Slightly warmer calm stone neutrals, Forest Sage accent, low visual fatigue.",
+  "$extensions": {
+    "com.designkit.meta": {
+      "id": "nordic-paper",
+      "name": "Nordic Paper",
+      "tier": "dashboard-core",
+      "scope": "full-app",
+      "lineage": "Scandinavian utility, Muji stationery, calm desktop productivity",
+      "bestFor": "Warmer dashboards, everyday QOL utilities, personal knowledge & task hubs",
+      "surfaceSeparation": "whisper-lift",
+      "surfaceSeparationSecondary": "flat-hairline",
+      "labelProfile": "sentence-case",
+      "radiusProfile": "precision"
+    }
+  },
+  "color": {
+    "canvas": {
+      "$type": "color",
+      "$value": "#F6F6F3",
+      "$description": "Warm stone page canvas",
+      "$extensions": { "com.designkit.mode": { "light": "#F6F6F3", "dark": "#171917" } }
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "Primary card surface",
+      "$extensions": { "com.designkit.mode": { "light": "#FFFFFF", "dark": "#1F221F" } }
+    },
+    "surface-subtle": {
+      "$type": "color",
+      "$value": "#EFEFE9",
+      "$description": "Secondary/inset surface",
+      "$extensions": { "com.designkit.mode": { "light": "#EFEFE9", "dark": "#282C28" } }
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#E4E4DD",
+      "$description": "Default 1px structural border",
+      "$extensions": { "com.designkit.mode": { "light": "#E4E4DD", "dark": "#2F342F" } }
+    },
+    "border-strong": {
+      "$type": "color",
+      "$value": "#CACAC0",
+      "$description": "Control border",
+      "$extensions": { "com.designkit.mode": { "light": "#CACAC0", "dark": "#444B44" } }
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#22231F",
+      "$description": "Primary text ink",
+      "$extensions": { "com.designkit.mode": { "light": "#22231F", "dark": "#E9ECE8" } }
+    },
+    "ink-muted": {
+      "$type": "color",
+      "$value": "#65675F",
+      "$description": "Muted metadata ink",
+      "$extensions": { "com.designkit.mode": { "light": "#65675F", "dark": "#989F96" } }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#2D6A4F",
+      "$description": "Forest Sage primary CTA and active indicator",
+      "$extensions": { "com.designkit.mode": { "light": "#2D6A4F", "dark": "#68B88E" } }
+    },
+    "accent-ink": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "Foreground text on solid accent CTA",
+      "$extensions": { "com.designkit.mode": { "light": "#FFFFFF", "dark": "#112219" } }
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "#E7F1EC",
+      "$description": "Muted accent tint for KPI icon badges and active states",
+      "$extensions": { "com.designkit.mode": { "light": "#E7F1EC", "dark": "#1B2E24" } }
+    },
+    "accent-halo": {
+      "$type": "color",
+      "$value": "rgba(45, 106, 79, 0.22)",
+      "$description": "Quiet Tinted Halo keyboard focus ring",
+      "$extensions": { "com.designkit.mode": { "light": "rgba(45, 106, 79, 0.22)", "dark": "rgba(104, 184, 142, 0.26)" } }
+    },
+    "positive": {
+      "$type": "color",
+      "$value": "#2D6A4F",
+      "$description": "Positive status",
+      "$extensions": { "com.designkit.mode": { "light": "#2D6A4F", "dark": "#68B88E" } }
+    },
+    "positive-soft": {
+      "$type": "color",
+      "$value": "#E7F1EC",
+      "$description": "Positive subtle fill",
+      "$extensions": { "com.designkit.mode": { "light": "#E7F1EC", "dark": "#1B2E24" } }
+    },
+    "negative": {
+      "$type": "color",
+      "$value": "#B8423E",
+      "$description": "Negative / error status",
+      "$extensions": { "com.designkit.mode": { "light": "#B8423E", "dark": "#E67A76" } }
+    },
+    "negative-soft": {
+      "$type": "color",
+      "$value": "#F8E9E8",
+      "$description": "Negative subtle fill",
+      "$extensions": { "com.designkit.mode": { "light": "#F8E9E8", "dark": "#311C1B" } }
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#A36818",
+      "$description": "Warning status",
+      "$extensions": { "com.designkit.mode": { "light": "#A36818", "dark": "#DFAC5A" } }
+    },
+    "warning-soft": {
+      "$type": "color",
+      "$value": "#F7EFE2",
+      "$description": "Warning subtle fill",
+      "$extensions": { "com.designkit.mode": { "light": "#F7EFE2", "dark": "#2F2516" } }
+    },
+    "chart-1": {
+      "$type": "color",
+      "$value": "#2D6A4F",
+      "$description": "Primary series",
+      "$extensions": { "com.designkit.mode": { "light": "#2D6A4F", "dark": "#68B88E" } }
+    },
+    "chart-2": {
+      "$type": "color",
+      "$value": "#4A7C9B",
+      "$description": "Secondary series",
+      "$extensions": { "com.designkit.mode": { "light": "#4A7C9B", "dark": "#76A8C9" } }
+    },
+    "chart-3": {
+      "$type": "color",
+      "$value": "#A36818",
+      "$description": "Tertiary series",
+      "$extensions": { "com.designkit.mode": { "light": "#A36818", "dark": "#DFAC5A" } }
+    },
+    "chart-4": {
+      "$type": "color",
+      "$value": "#7E8278",
+      "$description": "Baseline series",
+      "$extensions": { "com.designkit.mode": { "light": "#7E8278", "dark": "#8D948B" } }
+    }
+  },
+  "elevation": {
+    "surface": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgba(24, 26, 22, 0.05), 0 1px 1px rgba(24, 26, 22, 0.025)",
+      "$description": "Whisper Lift physical edge shadow in Light mode; hairline-only in Dark mode",
+      "$extensions": {
+        "com.designkit.mode": {
+          "light": "0 1px 2px rgba(24, 26, 22, 0.05), 0 1px 1px rgba(24, 26, 22, 0.025)",
+          "dark": "none"
+        }
+      }
+    }
+  }
+}

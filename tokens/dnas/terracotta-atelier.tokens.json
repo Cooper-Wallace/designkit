@@ -1,0 +1,159 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Terracotta Atelier — Expressive / Non-Dashboard DNA (Sans + Mono, Whisper Lift). Warm clay/kiln palette suited for media utilities, portals, and creative tools.",
+  "$extensions": {
+    "com.designkit.meta": {
+      "id": "terracotta-atelier",
+      "name": "Terracotta Atelier",
+      "tier": "expressive-app",
+      "scope": "non-dashboard",
+      "lineage": "Mid-century modern craft, warm ceramic glazes, studio portals",
+      "bestFor": "Media organizers, personal portals, showcases, non-dashboard web apps",
+      "surfaceSeparation": "whisper-lift",
+      "surfaceSeparationSecondary": "flat-hairline",
+      "labelProfile": "sentence-case",
+      "radiusProfile": "soft-utility"
+    }
+  },
+  "color": {
+    "canvas": {
+      "$type": "color",
+      "$value": "#F5EFE4",
+      "$description": "Warm linen page canvas",
+      "$extensions": { "com.designkit.mode": { "light": "#F5EFE4", "dark": "#1A1512" } }
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#FCF9F2",
+      "$description": "Primary surface",
+      "$extensions": { "com.designkit.mode": { "light": "#FCF9F2", "dark": "#231D19" } }
+    },
+    "surface-subtle": {
+      "$type": "color",
+      "$value": "#EAE0CF",
+      "$description": "Inset/secondary surface",
+      "$extensions": { "com.designkit.mode": { "light": "#EAE0CF", "dark": "#2E2621" } }
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#D5C8B5",
+      "$description": "Default 1px structural border",
+      "$extensions": { "com.designkit.mode": { "light": "#D5C8B5", "dark": "#40352E" } }
+    },
+    "border-strong": {
+      "$type": "color",
+      "$value": "#AE9B82",
+      "$description": "Control border",
+      "$extensions": { "com.designkit.mode": { "light": "#AE9B82", "dark": "#615146" } }
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#241A14",
+      "$description": "Primary espresso ink",
+      "$extensions": { "com.designkit.mode": { "light": "#241A14", "dark": "#F3EAE0" } }
+    },
+    "ink-muted": {
+      "$type": "color",
+      "$value": "#665547",
+      "$description": "Secondary warm ink",
+      "$extensions": { "com.designkit.mode": { "light": "#665547", "dark": "#B09D8E" } }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#C04428",
+      "$description": "Terracotta primary CTA and highlight",
+      "$extensions": { "com.designkit.mode": { "light": "#C04428", "dark": "#E87456" } }
+    },
+    "accent-ink": {
+      "$type": "color",
+      "$value": "#FCF9F2",
+      "$description": "Foreground ink on solid terracotta CTA",
+      "$extensions": { "com.designkit.mode": { "light": "#FCF9F2", "dark": "#1A120E" } }
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "#F6E4DE",
+      "$description": "Muted terracotta tint",
+      "$extensions": { "com.designkit.mode": { "light": "#F6E4DE", "dark": "#361E18" } }
+    },
+    "accent-halo": {
+      "$type": "color",
+      "$value": "rgba(192, 68, 40, 0.24)",
+      "$description": "Quiet Tinted Halo keyboard focus ring",
+      "$extensions": { "com.designkit.mode": { "light": "rgba(192, 68, 40, 0.24)", "dark": "rgba(232, 116, 86, 0.28)" } }
+    },
+    "positive": {
+      "$type": "color",
+      "$value": "#3D6B35",
+      "$description": "Olive positive state",
+      "$extensions": { "com.designkit.mode": { "light": "#3D6B35", "dark": "#7EB86D" } }
+    },
+    "positive-soft": {
+      "$type": "color",
+      "$value": "#E7F0E5",
+      "$description": "Olive subtle badge fill",
+      "$extensions": { "com.designkit.mode": { "light": "#E7F0E5", "dark": "#1E2B1C" } }
+    },
+    "negative": {
+      "$type": "color",
+      "$value": "#A62B24",
+      "$description": "Error state",
+      "$extensions": { "com.designkit.mode": { "light": "#A62B24", "dark": "#EB6E67" } }
+    },
+    "negative-soft": {
+      "$type": "color",
+      "$value": "#F7E4E3",
+      "$description": "Error subtle badge fill",
+      "$extensions": { "com.designkit.mode": { "light": "#F7E4E3", "dark": "#331A19" } }
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#A66A12",
+      "$description": "Mustard warning state",
+      "$extensions": { "com.designkit.mode": { "light": "#A66A12", "dark": "#E3B04B" } }
+    },
+    "warning-soft": {
+      "$type": "color",
+      "$value": "#F6EDDD",
+      "$description": "Warning subtle badge fill",
+      "$extensions": { "com.designkit.mode": { "light": "#F6EDDD", "dark": "#322614" } }
+    },
+    "chart-1": {
+      "$type": "color",
+      "$value": "#C04428",
+      "$description": "Primary series",
+      "$extensions": { "com.designkit.mode": { "light": "#C04428", "dark": "#E87456" } }
+    },
+    "chart-2": {
+      "$type": "color",
+      "$value": "#B68325",
+      "$description": "Secondary series",
+      "$extensions": { "com.designkit.mode": { "light": "#B68325", "dark": "#E3B04B" } }
+    },
+    "chart-3": {
+      "$type": "color",
+      "$value": "#3D6B35",
+      "$description": "Tertiary series",
+      "$extensions": { "com.designkit.mode": { "light": "#3D6B35", "dark": "#7EB86D" } }
+    },
+    "chart-4": {
+      "$type": "color",
+      "$value": "#7D6B5D",
+      "$description": "Baseline series",
+      "$extensions": { "com.designkit.mode": { "light": "#7D6B5D", "dark": "#9E8A7A" } }
+    }
+  },
+  "elevation": {
+    "surface": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgba(36, 26, 20, 0.06), 0 1px 1px rgba(36, 26, 20, 0.03)",
+      "$description": "Whisper Lift physical edge shadow in Light mode; hairline-only in Dark mode",
+      "$extensions": {
+        "com.designkit.mode": {
+          "light": "0 1px 2px rgba(36, 26, 20, 0.06), 0 1px 1px rgba(36, 26, 20, 0.03)",
+          "dark": "none"
+        }
+      }
+    }
+  }
+}

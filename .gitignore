@@ -1,0 +1,32 @@
+# Compiled binaries & build caches
+/bin/
+/designkit
+*.exe
+*.test
+*.out
+coverage.txt
+
+# Node / Astro Starlight / Style Dictionary
+node_modules/
+.astro/
+portal/dist/
+build/node_modules/
+
+# Playwright / test artifacts
+test-results/
+playwright-report/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Never commit lifted third-party font binaries (use tokens/fonts.json references)
+*.woff
+*.woff2
+*.ttf
+*.otf
+*.eot

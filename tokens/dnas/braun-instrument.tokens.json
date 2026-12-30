@@ -1,0 +1,159 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Braun Instrument — Dashboard Core Benchmark #1. Warm matte industrial neutrals, Whisper Lift / Flat Hairline precision, Signal Orange accent.",
+  "$extensions": {
+    "com.designkit.meta": {
+      "id": "braun-instrument",
+      "name": "Braun Instrument",
+      "tier": "dashboard-core",
+      "scope": "full-app",
+      "lineage": "Dieter Rams industrial design, Braun hardware, Swiss technical grids",
+      "bestFor": "Analytical dashboards, telemetry consoles, engineering workbenches",
+      "surfaceSeparation": "whisper-lift",
+      "surfaceSeparationSecondary": "flat-hairline",
+      "labelProfile": "uppercase-mono",
+      "radiusProfile": "precision"
+    }
+  },
+  "color": {
+    "canvas": {
+      "$type": "color",
+      "$value": "#F3F2EE",
+      "$description": "Page canvas ground",
+      "$extensions": { "com.designkit.mode": { "light": "#F3F2EE", "dark": "#141413" } }
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "Primary card/panel surface",
+      "$extensions": { "com.designkit.mode": { "light": "#FFFFFF", "dark": "#1C1C1A" } }
+    },
+    "surface-subtle": {
+      "$type": "color",
+      "$value": "#EAE8E1",
+      "$description": "Inset/secondary surface (sidebars, pill strips, metric wells)",
+      "$extensions": { "com.designkit.mode": { "light": "#EAE8E1", "dark": "#242421" } }
+    },
+    "border": {
+      "$type": "color",
+      "$value": "#D8D5CC",
+      "$description": "Default 1px structural hairline border",
+      "$extensions": { "com.designkit.mode": { "light": "#D8D5CC", "dark": "#2F2F2B" } }
+    },
+    "border-strong": {
+      "$type": "color",
+      "$value": "#B8B4A8",
+      "$description": "Control border (inputs, secondary buttons)",
+      "$extensions": { "com.designkit.mode": { "light": "#B8B4A8", "dark": "#464640" } }
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#171715",
+      "$description": "Primary high-contrast foreground text",
+      "$extensions": { "com.designkit.mode": { "light": "#171715", "dark": "#EEEDE8" } }
+    },
+    "ink-muted": {
+      "$type": "color",
+      "$value": "#5C5B55",
+      "$description": "Secondary metadata, captions, axis labels",
+      "$extensions": { "com.designkit.mode": { "light": "#5C5B55", "dark": "#9A9990" } }
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#D9480F",
+      "$description": "Signature Signal Orange primary CTA and active indicator",
+      "$extensions": { "com.designkit.mode": { "light": "#D9480F", "dark": "#FF6A2B" } }
+    },
+    "accent-ink": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "Foreground text on solid accent CTA",
+      "$extensions": { "com.designkit.mode": { "light": "#FFFFFF", "dark": "#141413" } }
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "#FBEAE3",
+      "$description": "Muted accent tint for KPI icon badges and active tabs",
+      "$extensions": { "com.designkit.mode": { "light": "#FBEAE3", "dark": "#331D15" } }
+    },
+    "accent-halo": {
+      "$type": "color",
+      "$value": "rgba(217, 72, 15, 0.24)",
+      "$description": "Quiet Tinted Halo keyboard focus ring",
+      "$extensions": { "com.designkit.mode": { "light": "rgba(217, 72, 15, 0.24)", "dark": "rgba(255, 106, 43, 0.28)" } }
+    },
+    "positive": {
+      "$type": "color",
+      "$value": "#1F6E43",
+      "$description": "Positive delta / healthy verification status",
+      "$extensions": { "com.designkit.mode": { "light": "#1F6E43", "dark": "#4FB87B" } }
+    },
+    "positive-soft": {
+      "$type": "color",
+      "$value": "#E6F3EC",
+      "$description": "Positive subtle badge background",
+      "$extensions": { "com.designkit.mode": { "light": "#E6F3EC", "dark": "#172B20" } }
+    },
+    "negative": {
+      "$type": "color",
+      "$value": "#B82E2E",
+      "$description": "Error / negative delta / blocked state",
+      "$extensions": { "com.designkit.mode": { "light": "#B82E2E", "dark": "#F06A6A" } }
+    },
+    "negative-soft": {
+      "$type": "color",
+      "$value": "#F9E7E7",
+      "$description": "Negative subtle badge background",
+      "$extensions": { "com.designkit.mode": { "light": "#F9E7E7", "dark": "#311919" } }
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#A66500",
+      "$description": "Drift advisory / warning status",
+      "$extensions": { "com.designkit.mode": { "light": "#A66500", "dark": "#E5A93B" } }
+    },
+    "warning-soft": {
+      "$type": "color",
+      "$value": "#F8EFE0",
+      "$description": "Warning subtle badge background",
+      "$extensions": { "com.designkit.mode": { "light": "#F8EFE0", "dark": "#302414" } }
+    },
+    "chart-1": {
+      "$type": "color",
+      "$value": "#D9480F",
+      "$description": "Primary data series",
+      "$extensions": { "com.designkit.mode": { "light": "#D9480F", "dark": "#FF6A2B" } }
+    },
+    "chart-2": {
+      "$type": "color",
+      "$value": "#2D5D7B",
+      "$description": "Secondary comparison series",
+      "$extensions": { "com.designkit.mode": { "light": "#2D5D7B", "dark": "#69A8CC" } }
+    },
+    "chart-3": {
+      "$type": "color",
+      "$value": "#1F6E43",
+      "$description": "Tertiary series",
+      "$extensions": { "com.designkit.mode": { "light": "#1F6E43", "dark": "#4FB87B" } }
+    },
+    "chart-4": {
+      "$type": "color",
+      "$value": "#6B6A63",
+      "$description": "Baseline / reference series",
+      "$extensions": { "com.designkit.mode": { "light": "#6B6A63", "dark": "#8F8E85" } }
+    }
+  },
+  "elevation": {
+    "surface": {
+      "$type": "shadow",
+      "$value": "0 1px 2px rgba(23, 23, 21, 0.055), 0 1px 1px rgba(23, 23, 21, 0.025)",
+      "$description": "Whisper Lift physical edge shadow in Light mode; hairline-only in Dark mode",
+      "$extensions": {
+        "com.designkit.mode": {
+          "light": "0 1px 2px rgba(23, 23, 21, 0.055), 0 1px 1px rgba(23, 23, 21, 0.025)",
+          "dark": "none"
+        }
+      }
+    }
+  }
+}

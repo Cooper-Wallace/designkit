@@ -1,0 +1,13 @@
+{
+  "name": "@designkit/tokens-build",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Style Dictionary v4 multi-platform token build configuration for designkit (Web CSS/Tailwind v4, KDE Plasma 6 QML, macOS SwiftUI, Windows WinUI XAML).",
+  "scripts": {
+    "build": "node ./sd.config.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.3.0"
+  }
+}

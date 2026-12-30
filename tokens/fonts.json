@@ -1,0 +1,60 @@
+{
+  "policy": "upstream-reference-only",
+  "vendoredBinariesAllowed": false,
+  "rationale": "designkit never commits or redistributes lifted third-party font binaries (.woff2/.ttf/.otf). Web projects install verified upstream packages at build time; machine-native local applications rely on OS-native or workstation-provisioned system fonts.",
+  "webFonts": [
+    {
+      "id": "ibm-plex-sans",
+      "role": "ui-sans-primary",
+      "family": "IBM Plex Sans",
+      "license": "SIL OFL 1.1",
+      "upstreamRepo": "https://github.com/IBM/plex",
+      "npmPackage": "@fontsource-variable/ibm-plex-sans",
+      "fallbackStack": "\"IBM Plex Sans\", \"Helvetica Neue\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+    },
+    {
+      "id": "jetbrains-mono",
+      "role": "data-mono-primary",
+      "family": "JetBrains Mono",
+      "license": "SIL OFL 1.1",
+      "upstreamRepo": "https://github.com/JetBrains/JetBrainsMono",
+      "npmPackage": "@fontsource-variable/jetbrains-mono",
+      "fallbackStack": "\"JetBrains Mono\", \"SFMono-Regular\", \"Cascadia Mono\", ui-monospace, monospace"
+    },
+    {
+      "id": "geist-sans",
+      "role": "ui-sans-alternative",
+      "family": "Geist",
+      "license": "SIL OFL 1.1",
+      "upstreamRepo": "https://github.com/vercel/geist-font",
+      "npmPackage": "geist",
+      "fallbackStack": "\"Geist\", \"Helvetica Neue\", system-ui, sans-serif"
+    },
+    {
+      "id": "instrument-sans",
+      "role": "ui-sans-alternative",
+      "family": "Instrument Sans",
+      "license": "SIL OFL 1.1",
+      "upstreamRepo": "https://github.com/Instrument/instrument-sans",
+      "npmPackage": "@fontsource-variable/instrument-sans",
+      "fallbackStack": "\"Instrument Sans\", system-ui, sans-serif"
+    }
+  ],
+  "nativeOSFonts": {
+    "kde-plasma6": {
+      "sans": "Noto Sans",
+      "mono": "JetBrainsMono Nerd Font",
+      "note": "Provisioned at Layer 0 by riced-linux."
+    },
+    "macos": {
+      "sans": ".AppleSystemUIFont",
+      "mono": "SF Mono",
+      "note": "Built-in macOS San Francisco system typography."
+    },
+    "windows": {
+      "sans": "Segoe UI Variable",
+      "mono": "Cascadia Mono",
+      "note": "Built-in Windows 11 WinUI 3 system typography."
+    }
+  }
+}

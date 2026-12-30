@@ -1,0 +1,126 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "designkit Universal Craft Baseline — locked Pass 2 & Pass 3 structural geometry, density, typography, focus, and motion tokens.",
+  "radius": {
+    "razor": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "Flush/stacked grids and scoped technical motifs."
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Default Precision control radius (buttons, inputs, badges)."
+    },
+    "container": {
+      "$type": "dimension",
+      "$value": "6px",
+      "$description": "Default Precision container radius (cards, panels, popovers)."
+    },
+    "soft-control": {
+      "$type": "dimension",
+      "$value": "6px",
+      "$description": "Contextual Soft Utility control radius for kinder user-facing sections."
+    },
+    "soft-container": {
+      "$type": "dimension",
+      "$value": "10px",
+      "$description": "Contextual Soft Utility container radius and hard global ceiling."
+    },
+    "max-ceiling": {
+      "$type": "dimension",
+      "$value": "10px",
+      "$description": "Hard anti-slop ceiling enforced by designkit audit (no 16px-24px bulbous cards)."
+    }
+  },
+  "spacing": {
+    "card-compact": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Compact Instrument card padding for dense lists and small tables."
+    },
+    "card-balanced": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Default Balanced Studio card padding."
+    },
+    "card-airy": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Scoped Airy padding for media- or color-led expressive pages."
+    },
+    "row-compact": {
+      "$type": "dimension",
+      "$value": "30px",
+      "$description": "Compact Instrument table/list row height."
+    },
+    "row-balanced": {
+      "$type": "dimension",
+      "$value": "38px",
+      "$description": "Default Balanced Studio table/list row height."
+    }
+  },
+  "border": {
+    "width-default": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "Standard crisp 1px hairline border."
+    }
+  },
+  "focus": {
+    "halo-width": {
+      "$type": "dimension",
+      "$value": "3px",
+      "$description": "Default Quiet Tinted Halo ring thickness."
+    },
+    "offset-width": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Secondary Crisp Accent Offset focus ring width."
+    },
+    "offset-gap": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Secondary Crisp Accent Offset breathing gap."
+    }
+  },
+  "motion": {
+    "duration-fast": {
+      "$type": "duration",
+      "$value": "120ms",
+      "$description": "Crisp functional micro-interaction duration."
+    },
+    "duration-default": {
+      "$type": "duration",
+      "$value": "140ms",
+      "$description": "Default state transition duration (no spring/bounce in tools)."
+    },
+    "easing-functional": {
+      "$type": "cubicBezier",
+      "$value": "cubic-bezier(0.2, 0, 0, 1)",
+      "$description": "Decisive, zero-overshoot functional easing curve."
+    }
+  },
+  "typography": {
+    "font-sans": {
+      "$type": "fontFamily",
+      "$value": "\"IBM Plex Sans\", \"Helvetica Neue\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "$description": "Primary UI sans stack (Sans + Mono only; no serif display headings)."
+    },
+    "font-mono": {
+      "$type": "fontFamily",
+      "$value": "\"JetBrains Mono\", \"SFMono-Regular\", \"Cascadia Mono\", ui-monospace, monospace",
+      "$description": "Monospace stack for tabular metrics, IDs, timestamps, and engineering labels."
+    },
+    "display-tracking": {
+      "$type": "dimension",
+      "$value": "-0.025em",
+      "$description": "Tight engineered letter-spacing for display headings."
+    },
+    "label-mono-tracking": {
+      "$type": "dimension",
+      "$value": "0.06em",
+      "$description": "Tracked spacing for optional uppercase mono engineering labels."
+    }
+  }
+}
